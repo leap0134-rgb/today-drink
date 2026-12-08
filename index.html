@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="今天喝什麼？依照心情、預算與口味，找到今天最適合的一杯手搖飲。">
+  <title>今天喝什麼？｜手搖飲推薦所</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-icon">🧋</span><span>DRINK<span class="brand-light">DAY</span></span></a>
+    <nav><a href="#how">使用方式</a><a href="#finder">開始推薦</a><a href="#popular">人氣飲品</a></nav>
+    <a class="nav-cta" href="#finder">幫我選一杯 <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> YOUR DAILY DRINK SELECTOR</p>
+        <h1>今天喝什麼？<br><em>讓好喝的，</em><br>替今天加點甜。</h1>
+        <p class="hero-desc">選擇你的心情、口味和預算，<br>把選擇困難交給我們！</p>
+        <a class="primary-btn" href="#finder">開始尋找今日飲料 <span>↓</span></a>
+        <div class="hero-note"><span>✦</span> 每天一杯小確幸，從這裡開始。</div>
+      </div>
+      <div class="hero-art" aria-label="手搖飲插畫">
+        <div class="sun-shape"></div>
+        <div class="floating f1">♥</div><div class="floating f2">✦</div><div class="floating f3">✧</div>
+        <div class="drink-cup">
+          <div class="straw"></div><div class="cup-lid"></div>
+          <div class="tea">
+            <div class="foam"></div>
+            <div class="pearls"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+          <div class="cup-label"><b>DRINK</b><small>your happy moment</small></div>
+        </div>
+        <div class="art-caption">A LITTLE SIP OF JOY</div>
+      </div>
+    </section>
+
+    <section class="ticker"><span>GOOD MOOD</span> ✳ <span>GOOD DRINK</span> ✳ <span>GOOD DAY</span> ✳ <span>GOOD MOOD</span> ✳ <span>GOOD DRINK</span></section>
+
+    <section class="finder-section section-wrap" id="finder">
+      <div class="section-heading">
+        <p class="eyebrow">01 / FIND YOUR DRINK</p>
+        <h2>今天的你，想喝哪一種？</h2>
+        <p>完成以下小選擇，讓我們幫你配對專屬飲料。</p>
+      </div>
+      <div class="finder-card">
+        <div class="step-head"><span class="step-number">01</span><div><b>告訴我們今天的狀態</b><small>從心情開始，找到今天的好味道。</small></div></div>
+        <div class="field-block">
+          <label>今天的心情是？</label>
+          <div class="choice-grid mood-grid" data-group="mood">
+            <button class="choice selected" data-value="療癒"><span>🍮</span><b>想被療癒</b><small>甜甜的幸福感</small></button>
+            <button class="choice" data-value="清爽"><span>🍋</span><b>想要清爽</b><small>解渴又沒負擔</small></button>
+            <button class="choice" data-value="濃郁"><span>🥛</span><b>想喝濃郁</b><small>奶香茶香都要</small></button>
+            <button class="choice" data-value="驚喜"><span>🎲</span><b>交給命運</b><small>今天來點驚喜</small></button>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field-block">
+            <label for="category">偏好的飲料種類</label>
+            <select id="category"><option value="全部">都可以，幫我決定</option><option value="奶茶">奶茶類</option><option value="鮮奶茶">鮮奶茶類</option><option value="水果茶">水果茶類</option><option value="純茶">純茶類</option><option value="特調">特色特調</option></select>
+          </div>
+          <div class="field-block">
+            <label for="budget">今天的預算</label>
+            <select id="budget"><option value="50">NT$50 以下</option><option value="60">NT$60 以下</option><option value="70" selected>NT$70 以下</option><option value="100">NT$100 以下</option></select>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field-block">
+            <label for="sugar">甜度偏好</label>
+            <select id="sugar"><option>無糖</option><option selected>微糖</option><option>半糖</option><option>少糖</option><option>全糖</option></select>
+          </div>
+          <div class="field-block">
+            <label for="ice">冰塊偏好</label>
+            <select id="ice"><option>去冰</option><option selected>微冰</option><option>少冰</option><option>正常冰</option><option>熱飲</option></select>
+          </div>
+        </div>
+        <div class="field-block">
+          <label>配料偏好</label>
+          <div class="pill-options" data-group="topping">
+            <button class="pill selected" data-value="都可以">都可以</button><button class="pill" data-value="珍珠控">珍珠控</button><button class="pill" data-value="不加料">不加料</button>
+          </div>
+        </div>
+        <button class="submit-btn" id="recommendBtn">✨ 幫我決定今天喝什麼！ <span>→</span></button>
+        <p class="form-hint">小提醒：推薦品項與價格為示範資料，實際供應及價格依店家為準。</p>
+      </div>
+    </section>
+
+    <section class="result-section section-wrap hidden" id="resultSection">
+      <div class="section-heading">
+        <p class="eyebrow">02 / YOUR DRINK MATCH</p>
+        <h2>今天的專屬推薦出爐！</h2>
+        <p>依照你剛剛的選擇，這杯可能很適合今天的你。</p>
+      </div>
+      <div class="result-card">
+        <div class="result-visual"><div class="result-orbit"></div><div class="result-emoji" id="resultEmoji">🧋</div><span class="result-sticker">TODAY'S<br> PICK!</span></div>
+        <div class="result-info">
+          <span class="match-label">✦ YOUR DRINK MATCH</span>
+          <h3 id="drinkName">珍珠鮮奶茶</h3>
+          <p id="drinkDesc">香濃奶茶搭配Q彈珍珠，經典又療癒。</p>
+          <div class="price" id="drinkPrice">NT$65</div>
+          <div class="tags" id="drinkTags"></div>
+          <div class="order-summary" id="orderSummary"></div>
+          <div class="result-actions"><button class="primary-btn" id="againBtn">再幫我抽一杯 ↻</button><button class="outline-btn" onclick="window.print()">列印推薦結果</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="how-section" id="how">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <p class="eyebrow">HOW IT WORKS</p><h2>三個步驟，找到你的今日飲料</h2>
+          <p>不用再站在飲料店門口猶豫不決！</p>
+        </div>
+        <div class="how-grid">
+          <article><span class="how-icon">📝</span><span class="how-no">STEP 01</span><h3>選擇喜好</h3><p>依照心情、飲料種類與預算，設定今天的飲料條件。</p></article>
+          <article><span class="how-icon">✨</span><span class="how-no">STEP 02</span><h3>智慧配對</h3><p>系統根據你的條件篩選飲品，挑出適合的推薦選項。</p></article>
+          <article><span class="how-icon">🧋</span><span class="how-no">STEP 03</span><h3>享受好滋味</h3><p>查看推薦飲料、客製甜度冰塊，開啟今天的小確幸。</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="popular-section section-wrap" id="popular">
+      <div class="section-heading">
+        <p class="eyebrow">DRINK COLLECTION</p><h2>人氣飲品靈感</h2><p>今天想來點經典，還是換個新口味？</p>
+      </div>
+      <div class="popular-grid">
+        <article class="popular-card peach"><span>🧋</span><small>MILK TEA</small><h3>珍珠奶茶</h3><p>茶香與珍珠的經典組合</p></article>
+        <article class="popular-card green"><span>🍃</span><small>PURE TEA</small><h3>四季春青茶</h3><p>清香回甘，簡單耐喝</p></article>
+        <article class="popular-card pink"><span>🍓</span><small>FRUIT TEA</small><h3>水果茶</h3><p>果香滿滿，酸甜清爽</p></article>
+        <article class="popular-card cream"><span>🥛</span><small>FRESH MILK</small><h3>鮮奶茶</h3><p>濃郁奶香，溫柔順口</p></article>
+      </div>
+    </section>
+
+    <section class="closing"><p>YOUR DAY, YOUR DRINK.</p><h2>今天也要喝得開心 ♡</h2><a href="#finder">重新選擇一杯 ↑</a></section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-icon">🧋</span><span>DRINK<span class="brand-light">DAY</span></span></a><span>今天喝什麼？手搖飲推薦系統</span><span>© 2026 DRINKDAY · SCHOOL PROJECT</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
