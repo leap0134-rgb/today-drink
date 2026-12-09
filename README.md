@@ -1,31 +1,35 @@
-# 今天喝什麼？DRINKDAY 手搖飲推薦系統
+# DRINKDAY｜今天喝什麼？手搖飲推薦系統
 
-這是一個純前端靜態網站，使用 HTML、CSS、JavaScript 製作，不需要安裝程式或 API 金鑰。
+這是一個可部署於 GitHub Pages 的靜態網站，使用 HTML、CSS、JavaScript 製作。
+
+## 網站功能
+- 依照心情、飲料種類、預算、甜度、冰塊與配料偏好推薦飲品。
+- 可重新抽選推薦結果。
+- 人氣飲品介紹。
+- 品牌情報站：50嵐、清心福全、麻古茶坊、CoCo 都可、得正。
+- 品牌分類篩選與關鍵字搜尋。
+- 品牌介紹、推薦品項、參考價格與官方網站／菜單參考連結。
+- 支援手機與桌面版畫面。
 
 ## 本機預覽
-1. 解壓縮 `today-drink-site.zip`。
-2. 開啟資料夾。
-3. 用瀏覽器開啟 `index.html`。
+解壓縮後以瀏覽器開啟 `index.html` 即可。
 
-## 發布到 GitHub Pages
-1. 登入 GitHub，建立一個新的 Repository（儲存庫）。
-2. Repository 名稱可用 `today-drink`。
-3. 可見度選 **Public**，再按 Create repository。
-4. 在新儲存庫頁面按 **Add file → Upload files**。
-5. 把 `index.html`、`style.css`、`script.js` 三個檔案拖曳上傳（也可以連同 README.md 一起上傳）。
-   - 注意：要上傳檔案本身，不要只上傳外層 ZIP。
-6. 按 **Commit changes**。
-7. 打開儲存庫的 **Settings → Pages**。
-8. 在 **Build and deployment** 區塊，Source 選 **Deploy from a branch**。
-9. Branch 選 `main`，資料夾選 `/ (root)`，按 **Save**。
-10. 等待一兩分鐘，重新整理 Pages 頁面，就會看到網站網址，通常長這樣：
-    `https://你的GitHub帳號.github.io/today-drink/`
+## 更新 GitHub Pages
+1. 解壓縮新版 ZIP。
+2. 進入 GitHub 的 `today-drink` Repository。
+3. 點選 Add file → Upload files。
+4. 將新版 `index.html`、`style.css`、`script.js`、`README.md` 全部拖曳上傳，允許覆蓋同名檔案。
+5. 按 Commit changes。
+6. 等待 GitHub Pages 自動重新部署，重新整理網站（必要時按 Ctrl+F5）。
 
-## 修改網站內容
-- `index.html`：網站文字與頁面區塊。
-- `style.css`：顏色、字體、排版與手機版樣式。
-- `script.js`：飲料品項、價格與推薦邏輯。
+## 資料與價格說明
+品牌資料為課堂展示用途的簡介整理。價格為參考區間，可能因地區、門市、杯型及季節活動而變動，實際資訊請以品牌官方公告或門市現場菜單為準。50嵐依區域有不同菜單；CoCo 連結為媒體菜單整理參考，非官方網站。推薦系統為前端條件配對示範，未串接即時 AI 或店家資料 API。
 
-## 注意
-- 目前飲料品項、價格為課堂展示用的示範資料，非即時店家菜單。
-- 推薦功能是依照使用者選項進行條件篩選與配對，並非連接大型語言模型的即時 AI。
+## 參考來源
+- 麻古茶坊官方網站：https://www.macutea.com.tw/
+- 麻古茶坊品牌介紹：https://www.macutea.com.tw/about.php
+- 清心福全官方網站：https://www.chingshin.tw/
+- 得正官方網站：https://dejeng.com/
+- 得正官方飲品頁：https://dejeng.com/drinks/
+- 50嵐菜單參考：https://findrink.tw/
+- CoCo 都可菜單參考（食尚玩家）：https://supertaste.tvbs.com.tw/food/347016

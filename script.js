@@ -38,3 +38,24 @@ function showDrink(){
 }
 document.getElementById('recommendBtn').addEventListener('click',()=>{currentPool=getPool();currentIndex=0;showDrink();});
 document.getElementById('againBtn').addEventListener('click',()=>{if(currentPool.length>1)currentIndex=(currentIndex+1)%currentPool.length;else currentPool=getPool();showDrink();});
+
+
+// 品牌情報站：分類篩選與即時搜尋
+let activeBrandFilter = "all";
+const brandCards = [...document.querySelectorAll(".brand-card")];
+function filterBrands(){
+ const keyword=(document.getElementById("brandSearch").value||"").trim().toLowerCase();
+ let visible=0;
+ brandCards.forEach(card=>{
+  const matchesCategory=activeBrandFilter==="all"||card.dataset.category===activeBrandFilter;
+  const matchesName=(card.dataset.name||"").toLowerCase().includes(keyword)||card.textContent.toLowerCase().includes(keyword);
+  card.hidden=!(matchesCategory&&matchesName); if(!card.hidden)visible++;
+ });
+ let empty=document.getElementById("brandEmpty");
+ if(!visible){if(!empty){empty=document.createElement("p");empty.id="brandEmpty";empty.className="brand-empty";empty.textContent="找不到符合條件的品牌，試試其他關鍵字吧！";document.getElementById("brandGrid").appendChild(empty);}}
+ else if(empty)empty.remove();
+}
+document.querySelectorAll(".brand-filter").forEach(button=>button.addEventListener("click",()=>{
+ document.querySelectorAll(".brand-filter").forEach(item=>item.classList.remove("active"));button.classList.add("active");activeBrandFilter=button.dataset.filter;filterBrands();
+}));
+document.getElementById("brandSearch").addEventListener("input",filterBrands);

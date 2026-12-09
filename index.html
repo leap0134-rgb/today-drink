@@ -13,7 +13,7 @@
 <body>
   <header class="topbar">
     <a class="brand" href="#"><span class="brand-icon">🧋</span><span>DRINK<span class="brand-light">DAY</span></span></a>
-    <nav><a href="#how">使用方式</a><a href="#finder">開始推薦</a><a href="#popular">人氣飲品</a></nav>
+    <nav><a href="#how">使用方式</a><a href="#finder">開始推薦</a><a href="#popular">人氣飲品</a><a href="#brands">品牌情報</a></nav>
     <a class="nav-cta" href="#finder">幫我選一杯 <span>↗</span></a>
   </header>
 
@@ -134,6 +134,74 @@
         <article class="popular-card green"><span>🍃</span><small>PURE TEA</small><h3>四季春青茶</h3><p>清香回甘，簡單耐喝</p></article>
         <article class="popular-card pink"><span>🍓</span><small>FRUIT TEA</small><h3>水果茶</h3><p>果香滿滿，酸甜清爽</p></article>
         <article class="popular-card cream"><span>🥛</span><small>FRESH MILK</small><h3>鮮奶茶</h3><p>濃郁奶香，溫柔順口</p></article>
+      </div>
+    </section>
+
+
+    <section class="brands-section" id="brands">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <p class="eyebrow">03 / BRAND DIRECTORY</p>
+          <h2>手搖飲品牌情報站</h2>
+          <p>認識人氣品牌、招牌飲品與價格區間，下一杯就有靈感。</p>
+        </div>
+        <div class="brand-toolbar">
+          <div class="brand-filters" role="group" aria-label="品牌類型篩選">
+            <button class="brand-filter active" data-filter="all">全部品牌</button>
+            <button class="brand-filter" data-filter="classic">經典茶飲</button>
+            <button class="brand-filter" data-filter="fruit">水果茶</button>
+            <button class="brand-filter" data-filter="oolong">烏龍茶系</button>
+          </div>
+          <input id="brandSearch" class="brand-search" type="search" placeholder="搜尋品牌名稱…" aria-label="搜尋品牌名稱">
+        </div>
+        <div class="brand-grid" id="brandGrid">
+          <article class="brand-card" data-category="classic" data-name="50嵐 五十嵐">
+            <div class="brand-card-top brand-yellow"><span class="brand-symbol">50</span><span class="brand-tag">經典人氣</span></div>
+            <div class="brand-card-body"><p class="brand-en">FIFTY LAN</p><h3>50嵐</h3><p class="brand-intro">以多元茶飲與配料組合聞名，從純茶、奶茶到珍波椰都有選擇。</p>
+              <div class="brand-detail"><b>推薦品項</b><span>四季春珍波椰、波霸奶茶、8冰綠</span></div>
+              <div class="brand-detail"><b>參考價格</b><span>約 NT$35–75（北區常見品項；各區不同）</span></div>
+              <div class="brand-detail"><b>品牌特色</b><span>經典茶底、配料選擇多</span></div>
+              <a class="brand-link" href="https://findrink.tw/" target="_blank" rel="noopener">查看菜單參考 <span>↗</span></a>
+            </div>
+          </article>
+          <article class="brand-card" data-category="classic" data-name="清心福全">
+            <div class="brand-card-top brand-green"><span class="brand-symbol chinese">清心<br>福全</span><span class="brand-tag">日常茶飲</span></div>
+            <div class="brand-card-body"><p class="brand-en">CHING SHIN</p><h3>清心福全</h3><p class="brand-intro">提供多樣茶飲、奶茶與風味調飲，日常想換口味時選擇豐富。</p>
+              <div class="brand-detail"><b>推薦品項</b><span>優多系列、烏龍綠茶、冬瓜檸檬</span></div>
+              <div class="brand-detail"><b>參考價格</b><span>依品項、杯型與門市菜單為準</span></div>
+              <div class="brand-detail"><b>品牌特色</b><span>品項多元、經典與創新並行</span></div>
+              <a class="brand-link" href="https://www.chingshin.tw/" target="_blank" rel="noopener">前往官方網站 <span>↗</span></a>
+            </div>
+          </article>
+          <article class="brand-card" data-category="fruit" data-name="麻古茶坊 MACU">
+            <div class="brand-card-top brand-orange"><span class="brand-symbol macu">MACU</span><span class="brand-tag">鮮果茶代表</span></div>
+            <div class="brand-card-body"><p class="brand-en">MACU TEA</p><h3>麻古茶坊</h3><p class="brand-intro">主打鮮果茶飲，重視水果風味與茶飲搭配，也有芝芝、奶茶等系列。</p>
+              <div class="brand-detail"><b>推薦品項</b><span>芝芝葡萄果粒、楊枝甘露、果粒茶系列</span></div>
+              <div class="brand-detail"><b>參考價格</b><span>依季節品項、杯型與門市菜單為準</span></div>
+              <div class="brand-detail"><b>品牌特色</b><span>鮮果茶、芝芝系列、季節限定</span></div>
+              <a class="brand-link" href="https://www.macutea.com.tw/" target="_blank" rel="noopener">前往官方網站 <span>↗</span></a>
+            </div>
+          </article>
+          <article class="brand-card" data-category="fruit" data-name="CoCo 都可">
+            <div class="brand-card-top brand-coco"><span class="brand-symbol coco">CoCo</span><span class="brand-tag">活潑多元</span></div>
+            <div class="brand-card-body"><p class="brand-en">CoCo FRESH TEA & JUICE</p><h3>CoCo 都可</h3><p class="brand-intro">飲品類型多元，包含純茶、水果茶、奶茶與冰沙，常推出季節新品。</p>
+              <div class="brand-detail"><b>推薦品項</b><span>百香雙響炮、珍珠奶茶、芒果綠茶</span></div>
+              <div class="brand-detail"><b>參考價格</b><span>約 NT$30–90（依品項及杯型）</span></div>
+              <div class="brand-detail"><b>品牌特色</b><span>品項豐富、水果與冰沙選擇</span></div>
+              <a class="brand-link" href="https://supertaste.tvbs.com.tw/food/347016" target="_blank" rel="noopener">查看菜單參考 <span>↗</span></a>
+            </div>
+          </article>
+          <article class="brand-card" data-category="oolong" data-name="得正 Dejeng">
+            <div class="brand-card-top brand-black"><span class="brand-symbol dejeng">得正</span><span class="brand-tag">烏龍茶專門</span></div>
+            <div class="brand-card-body"><p class="brand-en">DEJENG</p><h3>得正</h3><p class="brand-intro">以烏龍茶為品牌核心，從原茶、奶茶、鮮奶到水果與芝士奶蓋系列延伸。</p>
+              <div class="brand-detail"><b>推薦品項</b><span>春烏龍、焙烏龍奶茶、芝士奶蓋春烏龍</span></div>
+              <div class="brand-detail"><b>參考價格</b><span>約 NT$25–70（依品項與杯型）</span></div>
+              <div class="brand-detail"><b>品牌特色</b><span>烏龍茶底、茶香層次</span></div>
+              <a class="brand-link" href="https://dejeng.com/" target="_blank" rel="noopener">前往官方網站 <span>↗</span></a>
+            </div>
+          </article>
+        </div>
+        <p class="brand-note">※ 品牌介紹與推薦品項為網站整理資訊；價格為參考區間，可能因地區、門市、杯型及季節新品而異。實際品項與售價請以品牌官方公告或門市現場菜單為準。50嵐各區菜單可能不同；CoCo 菜單連結為媒體整理參考，非官方網站。</p>
       </div>
     </section>
 
